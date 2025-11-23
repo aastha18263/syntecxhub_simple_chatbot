@@ -1,0 +1,6 @@
+[2025-11-23 03:03:35] USER: hi
+[2025-11-23 03:03:35] BOT: Hello! I am SyntexBot. How can I help you today?
+
+[2025-11-23 03:03:42] USER: bye
+[2025-11-23 03:03:42] BOT: Goodbye! Have a nice day.
+
